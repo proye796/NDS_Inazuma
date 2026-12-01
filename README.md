@@ -1,6 +1,6 @@
-# 이나즈마 일레븐 NDS 한국어 패치 v1.0.6.6
+# 이나즈마 일레븐 NDS 한국어 패치 v1.0.7
 
-배포일: 2026-11-29\
+배포일: 2026-12-01\
 대상: Inazuma Eleven 일본판 Rev 1 — YEEJ, revision 1
 
 배포 ZIP에는 원본 ROM이나 패치 완료 ROM이 포함되지 않습니다. 정품에서 추출한 아래 해시와 일치하는 일본판 NDS ROM이 필요합니다.
@@ -17,15 +17,15 @@
 
 | 파일 | 크기(바이트) | SHA-256 |
 |---|---|---|
-| InazumaEleven-KO-v1.0.6.6.nds | 134,217,728 | 93b93afa6eab7d0badf928816cae29389b1f87b3c53ac8f48aafc9d031cfc02b |
+| InazumaEleven-KO-v1.0.7.nds | 134,217,728 | 4709f42e60d988d5600cd09bb1a84018b4e205d255c3e5c29ffcd40e50b8d9c5 |
 
-결과 SHA-1: `d91f3998ec8e2642cb2e2938c9f15e9c0756a49c` (2026-11-29 선수 약칭 「사가미네터」 5자 수정 · v1.0.6.5까지의 수정 포함)
+결과 SHA-1: `2d4b81eec01c6f74f21d165c53ab76bf46e76ff6` (2026-12-01 시리즈 표기 통일 · v1.0.6.6까지의 수정 포함)
 
 ## 배포 파일
 
 | 파일 | 크기(바이트) | SHA-256 |
 |---|---|---|
-| InazumaEleven-KO-v1.0.6.6.zip | 2,606,050 | 9cb5617daff287815b5e9246934b1d3ca6032be082df2c1ab72b7fb6e1cf11ee |
-| InazumaEleven-KO-v1.0.6.6.bps | 3,113,365 | a5180b3f26702e5da1a2081993df5faee8f5f8a01a5243e722483a4b7d8a51e8 |
+| InazumaEleven-KO-v1.0.7.zip | 2,607,784 | 881447e451a7103bd65915f39ba576abae25c4d108e64979b9b08dfb53d8b2f1 |
+| InazumaEleven-KO-v1.0.7.bps | 3,113,216 | bf15ee0fed8e3d8f2cd88e323845a798f8603815a6cdd21c5e85f71efacee626 |
 
 ZIP에는 BPS 패치, 적용 스크립트(apply_patch.py, bps.py), 설명서(README.txt), manifest.json, 사용한 글꼴 6종의 라이선스가 들어 있습니다. 내려받은 파일은 SHA256SUMS.txt로 확인할 수 있습니다.
